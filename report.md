@@ -1,7 +1,7 @@
 # Tréningový prehľad — Martin
 
-Synchronizované: 2026-11-29T13:40
-Vygenerované: 2026-11-29T13:40
+Synchronizované: 2026-11-29T23:13
+Vygenerované: 2026-11-29T23:13
 
 ## Cieľ
 - Cieľ polmaratónu: 1:45:00
@@ -24,7 +24,7 @@ Vygenerované: 2026-11-29T13:40
 - HRV: 73 ms
 - Pokojový tep: 46 bpm
 - Kroky: 14275 denne
-- Naposledy (2026-11-29): spánok 7:12:00, skóre 92, HRV 75, pripravenosť ráno 89 (high), aktuálne 89, stres 16
+- Naposledy (2026-11-29): spánok 7:12:00, skóre 92, HRV 75, pripravenosť ráno 89 (high), aktuálne 95, stres 16
 - Pripravenosť = ranná hodnota po prebudení (Garmin Training Readiness). Aktuálna počas dňa klesá s každou aktivitou.
 
 ### Posledných 14 dní po dňoch
