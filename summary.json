@@ -1,20 +1,39 @@
 {
- "generated_at": "2026-12-01T07:48",
+ "generated_at": "2026-12-01T22:57",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-01T07:48",
+  "synced_at": "2026-12-01T22:57",
   "race_predictions": {
-   "time5k_s": 1265,
-   "time10k_s": 2716,
-   "half_s": 6188,
-   "marathon_s": 13805
+   "time5k_s": 1267,
+   "time10k_s": 2722,
+   "half_s": 6212,
+   "marathon_s": 13857
   },
-  "endurance_score": null,
-  "hill_score": null,
+  "training_status": "PRODUCTIVE_3",
+  "garmin_load": {
+   "ratio": 0.8,
+   "acute": 327,
+   "chronic": 380,
+   "status": "OPTIMAL",
+   "chronic_min": 304.0,
+   "chronic_max": 570.0,
+   "raw": {
+    "acwrPercent": 33,
+    "acwrStatus": "OPTIMAL",
+    "acwrStatusFeedback": "FEEDBACK_2",
+    "dailyTrainingLoadAcute": 327,
+    "maxTrainingLoadChronic": 570.0,
+    "minTrainingLoadChronic": 304.0,
+    "dailyTrainingLoadChronic": 380,
+    "dailyAcuteChronicWorkloadRatio": 0.8
+   }
+  },
+  "endurance_score": 6357,
+  "hill_score": 53,
   "fitness_age": 24.26854677229122,
   "garmin_prs": [
    {
@@ -87,18 +106,18 @@
    },
    {
     "week": "2026-11-30",
-    "moderate": 0,
+    "moderate": 47,
     "vigorous": 36,
     "goal": 150
    }
   ]
  },
  "training_load": {
-  "source": "odhad",
-  "acute": 218,
-  "chronic": 279,
-  "acwr": 0.78,
-  "band": "low",
+  "source": "garmin",
+  "acute": 327,
+  "chronic": 380,
+  "acwr": 0.8,
+  "band": "optimal",
   "note": "Garmin pasma: <0.8 nizke, 0.8-1.4 optimalne, 1.5-1.9 vysoke, 2.0+ velmi vysoke. source=garmin -> Garmin Load Ratio, source=odhad -> vlastny vypocet."
  },
  "readiness_note": "readiness = ranna hodnota po prebudeni, readiness_now = posledna hodnota dna",
@@ -2155,13 +2174,13 @@
   {
    "date": "2026-12-01",
    "vo2max": null,
-   "half_s": 6188,
-   "time5k_s": 1265,
-   "time10k_s": 2716,
-   "endurance_score": null,
-   "hill_score": null,
+   "half_s": 6212,
+   "time5k_s": 1267,
+   "time10k_s": 2722,
+   "endurance_score": 6357,
+   "hill_score": 53,
    "fitness_age": 24.26854677229122,
-   "load_ratio": null
+   "load_ratio": 0.8
   }
  ],
  "gear": [],
@@ -2216,7 +2235,7 @@
   },
   {
    "week": "2026-11-30",
-   "moderate": 0,
+   "moderate": 47,
    "vigorous": 36,
    "goal": 150
   }
@@ -5143,6 +5162,22 @@
    "cadence": 165.546875,
    "aerobic_te": 2.299999952316284,
    "vo2max": 52.0
+  },
+  {
+   "id": 25259713830,
+   "date": "2026-12-01",
+   "type": "squash",
+   "name": "Squash",
+   "distance_m": 3297.60009765625,
+   "duration_s": 3378.031005859375,
+   "moving_s": 2263.0,
+   "avg_hr": 102.0,
+   "max_hr": 130.0,
+   "avg_speed_mps": 0.9760000109672546,
+   "elev_gain_m": null,
+   "cadence": 82.84375,
+   "aerobic_te": 0.699999988079071,
+   "vo2max": null
   }
  ],
  "wellness": [
@@ -8034,29 +8069,34 @@
    "hrv_last_night": 71,
    "hrv_status": "BALANCED",
    "bb_max": 99,
-   "bb_min": 42,
+   "bb_min": 33,
    "readiness": 100,
    "readiness_level": "PRIME",
    "readiness_now": 100,
    "readiness_src": "morning",
    "rhr": 45.0,
-   "steps": 10566,
+   "steps": 11078,
    "stress_avg": 22
   },
   {
    "date": "2026-12-01",
-   "sleep_s": null,
-   "sleep_score": null,
-   "deep_s": null,
-   "light_s": null,
-   "rem_s": null,
-   "awake_s": null,
-   "hrv_last_night": null,
-   "hrv_status": null,
-   "readiness": null,
-   "readiness_now": null,
-   "readiness_level": null,
-   "readiness_src": "none"
+   "sleep_s": 26150,
+   "sleep_score": 94,
+   "deep_s": 7080,
+   "light_s": 13200,
+   "rem_s": 5880,
+   "awake_s": 1440,
+   "hrv_last_night": 77,
+   "hrv_status": "BALANCED",
+   "bb_max": 100,
+   "bb_min": 38,
+   "readiness": 100,
+   "readiness_level": "PRIME",
+   "readiness_now": 100,
+   "readiness_src": "morning",
+   "rhr": 44.0,
+   "steps": 8331,
+   "stress_avg": 18
   }
  ]
 }

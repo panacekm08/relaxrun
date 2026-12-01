@@ -1,13 +1,13 @@
 # Tréningový prehľad — Martin
 
-Synchronizované: 2026-12-01T07:48
-Vygenerované: 2026-12-01T07:48
+Synchronizované: 2026-12-01T22:57
+Vygenerované: 2026-12-01T22:57
 
 ## Cieľ
 - Cieľ polmaratónu: 1:45:00
-- Garmin predikcia polmaratónu: 1:43:08
-- Rozdiel: −1:52 (pod cieľom)
-- Ďalšie predikcie: 5 km 21:05, 10 km 45:16, maratón 3:50:05
+- Garmin predikcia polmaratónu: 1:43:32
+- Rozdiel: −1:28 (pod cieľom)
+- Ďalšie predikcie: 5 km 21:07, 10 km 45:22, maratón 3:50:57
 
 ## Posledných 7 dní vs. predchádzajúcich 7 (behy)
 
@@ -17,14 +17,14 @@ Vygenerované: 2026-12-01T07:48
 | Objem | 22.8 km | 22.0 km | +0.8 km |
 | Priemerné tempo | 6:13/km | 5:35/km | – |
 | Priemerný tep | 137 bpm | 148 bpm | -11 bpm |
-| Priemerný spánok | 7:26:47 | 6:31:42 | +55 min |
+| Priemerný spánok | 7:25:13 | 6:31:42 | +54 min |
 
 ## Regenerácia (priemer za 7 dní)
-- Priemerný spánok: 7:26:47
-- HRV: 71 ms
+- Priemerný spánok: 7:25:13
+- HRV: 72 ms
 - Pokojový tep: 46 bpm
-- Kroky: 15109 denne
-- Naposledy (2026-12-01): spánok –, skóre –, HRV –, pripravenosť ráno –, stres –
+- Kroky: 14214 denne
+- Naposledy (2026-12-01): spánok 7:15:50, skóre 94, HRV 77, pripravenosť ráno 100 (prime), aktuálne 100, stres 18
 - Pripravenosť = ranná hodnota po prebudení (Garmin Training Readiness). Aktuálna počas dňa klesá s každou aktivitou.
 
 ### Posledných 14 dní po dňoch
@@ -43,14 +43,14 @@ Vygenerované: 2026-12-01T07:48
 | 2026-11-27 | 6:58:00 | 88 | 1:41:00 | 1:59:00 | 65 | 46 | 96 | 24 | 19640 |
 | 2026-11-28 | 8:05:41 | 100 | 1:51:00 | 2:15:00 | 69 | 42 | 100 | 24 | 20744 |
 | 2026-11-29 | 7:12:00 | 92 | 1:20:00 | 1:47:00 | 75 | 46 | 89 | 24 | 9932 |
-| 2026-11-30 | 7:19:00 | 95 | 1:17:00 | 2:12:00 | 71 | 45 | 100 | 22 | 10566 |
-| 2026-12-01 | – | – | – | – | – | – | – | – | – |
+| 2026-11-30 | 7:19:00 | 95 | 1:17:00 | 2:12:00 | 71 | 45 | 100 | 22 | 11078 |
+| 2026-12-01 | 7:15:50 | 94 | 1:58:00 | 1:38:00 | 77 | 44 | 100 | 18 | 8331 |
 
 ## Tréningová záťaž
-- Zdroj: vlastný odhad z tepu a trvania aktivít (Garmin hodnota nebola dostupná)
-- Akútna záťaž (7 dní): 218
-- Chronická (týždenný priemer za 28 dní): 279
-- ACWR (odhad): 0.78 (nízke)
+- Zdroj: Garmin Load Ratio (rovnaké číslo ako na hodinkách)
+- Akútna záťaž: 327
+- Chronická záťaž: 380
+- Load Ratio: 0.8 (optimálne)
 - Garmin pásma: pod 0,8 nízke · 0,8–1,4 optimálne · 1,5–1,9 vysoké · 2,0+ veľmi vysoké
 - Load Ratio meria len záťaž. O dennej forme viac povie ranná pripravenosť.
 
@@ -172,9 +172,9 @@ Všetkých 166 aktivít je v CSV nižšie (sekcia KOMPLETNÁ HISTÓRIA) a v súb
 
 ## Aktuálne hodnoty
 - VO2max: 52.1
-- Endurance score: –
-- Hill score: –
-- Stav tréningu podľa Garminu: –
+- Endurance score: 6357
+- Hill score: 53
+- Stav tréningu podľa Garminu: PRODUCTIVE_3
 
 ---
 
@@ -514,6 +514,6 @@ Stĺpce: datum,spanok,skore,hlboky,rem,lahky,hrv,pokojovy_tep,pripravenost_rano,
 2026-11-27,6:58:00,88,1:41:00,1:59:00,3:18:00,65,46,96,24,19640
 2026-11-28,8:05:41,100,1:51:00,2:15:00,4:00:00,69,42,100,24,20744
 2026-11-29,7:12:00,92,1:20:00,1:47:00,4:05:00,75,46,89,24,9932
-2026-11-30,7:19:00,95,1:17:00,2:12:00,3:50:00,71,45,100,22,10566
-2026-12-01,,,,,,,,,,
+2026-11-30,7:19:00,95,1:17:00,2:12:00,3:50:00,71,45,100,22,11078
+2026-12-01,7:15:50,94,1:58:00,1:38:00,3:40:00,77,44,100,18,8331
 ```
