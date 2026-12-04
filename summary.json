@@ -1,39 +1,20 @@
 {
- "generated_at": "2026-12-03T18:56",
+ "generated_at": "2026-12-04T05:26",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-03T18:56",
+  "synced_at": "2026-12-04T05:26",
   "race_predictions": {
    "time5k_s": 1264,
    "time10k_s": 2714,
    "half_s": 6217,
    "marathon_s": 13891
   },
-  "training_status": "PRODUCTIVE_3",
-  "garmin_load": {
-   "ratio": 1.0,
-   "acute": 401,
-   "chronic": 388,
-   "status": "OPTIMAL",
-   "chronic_min": 310.40000000000003,
-   "chronic_max": 582.0,
-   "raw": {
-    "acwrPercent": 42,
-    "acwrStatus": "OPTIMAL",
-    "acwrStatusFeedback": "FEEDBACK_2",
-    "dailyTrainingLoadAcute": 401,
-    "maxTrainingLoadChronic": 582.0,
-    "minTrainingLoadChronic": 310.40000000000003,
-    "dailyTrainingLoadChronic": 388,
-    "dailyAcuteChronicWorkloadRatio": 1.0
-   }
-  },
-  "endurance_score": 6344,
-  "hill_score": 53,
+  "endurance_score": null,
+  "hill_score": null,
   "fitness_age": 24.159283100150322,
   "garmin_prs": [
    {
@@ -113,10 +94,10 @@
   ]
  },
  "training_load": {
-  "source": "garmin",
-  "acute": 401,
-  "chronic": 388,
-  "acwr": 1.0,
+  "source": "odhad",
+  "acute": 206,
+  "chronic": 257,
+  "acwr": 0.8,
   "band": "optimal",
   "note": "Garmin pasma: <0.8 nizke, 0.8-1.4 optimalne, 1.5-1.9 vysoke, 2.0+ velmi vysoke. source=garmin -> Garmin Load Ratio, source=odhad -> vlastny vypocet."
  },
@@ -128,10 +109,10 @@
   "n": 4
  },
  "week_prev": {
-  "km": 16.0,
-  "pace": "5:24",
-  "hr": 149,
-  "n": 3
+  "km": 10.9,
+  "pace": "5:36",
+  "hr": 144,
+  "n": 2
  },
  "personal_records": [
   {
@@ -2203,6 +2184,17 @@
    "hill_score": 53,
    "fitness_age": 24.159283100150322,
    "load_ratio": 1.0
+  },
+  {
+   "date": "2026-12-04",
+   "vo2max": null,
+   "half_s": 6217,
+   "time5k_s": 1264,
+   "time10k_s": 2714,
+   "endurance_score": null,
+   "hill_score": null,
+   "fitness_age": 24.159283100150322,
+   "load_ratio": null
   }
  ],
  "gear": [],
@@ -2484,9 +2476,9 @@
   },
   "month_label": "2026-12",
   "year_label": "2026",
-  "day_of_month": 3,
+  "day_of_month": 4,
   "days_in_month": 31,
-  "day_of_year": 337,
+  "day_of_year": 338,
   "days_in_year": 365
  },
  "activities": [
@@ -8182,8 +8174,23 @@
    "readiness_now": 79,
    "readiness_src": "morning",
    "rhr": 49.0,
-   "steps": 3566,
-   "stress_avg": 22
+   "steps": 6602,
+   "stress_avg": 25
+  },
+  {
+   "date": "2026-12-04",
+   "sleep_s": null,
+   "sleep_score": null,
+   "deep_s": null,
+   "light_s": null,
+   "rem_s": null,
+   "awake_s": null,
+   "hrv_last_night": null,
+   "hrv_status": null,
+   "readiness": null,
+   "readiness_now": null,
+   "readiness_level": null,
+   "readiness_src": "none"
   }
  ]
 }
