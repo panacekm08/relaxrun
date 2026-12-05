@@ -1,39 +1,40 @@
 {
- "generated_at": "2026-12-05T13:37",
+ "generated_at": "2026-12-05T14:21",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-05T13:37",
+  "synced_at": "2026-12-05T14:21",
   "race_predictions": {
    "time5k_s": 1259,
-   "time10k_s": 2710,
-   "half_s": 6220,
-   "marathon_s": 13883
+   "time10k_s": 2708,
+   "half_s": 6218,
+   "marathon_s": 13879
   },
+  "vo2max": 51.6,
   "training_status": "PRODUCTIVE_3",
   "garmin_load": {
-   "ratio": 1.1,
-   "acute": 465,
-   "chronic": 397,
+   "ratio": 1.4,
+   "acute": 587,
+   "chronic": 419,
    "status": "OPTIMAL",
-   "chronic_min": 317.6,
-   "chronic_max": 595.5,
+   "chronic_min": 335.20000000000005,
+   "chronic_max": 628.5,
    "raw": {
-    "acwrPercent": 47,
+    "acwrPercent": 61,
     "acwrStatus": "OPTIMAL",
-    "acwrStatusFeedback": "FEEDBACK_2",
-    "dailyTrainingLoadAcute": 465,
-    "maxTrainingLoadChronic": 595.5,
-    "minTrainingLoadChronic": 317.6,
-    "dailyTrainingLoadChronic": 397,
-    "dailyAcuteChronicWorkloadRatio": 1.1
+    "acwrStatusFeedback": "FEEDBACK_3",
+    "dailyTrainingLoadAcute": 587,
+    "maxTrainingLoadChronic": 628.5,
+    "minTrainingLoadChronic": 335.20000000000005,
+    "dailyTrainingLoadChronic": 419,
+    "dailyAcuteChronicWorkloadRatio": 1.4
    }
   },
-  "endurance_score": 6347,
-  "hill_score": 52,
+  "endurance_score": 6348,
+  "hill_score": 53,
   "fitness_age": 24.00087100094728,
   "garmin_prs": [
    {
@@ -114,18 +115,18 @@
  },
  "training_load": {
   "source": "garmin",
-  "acute": 465,
-  "chronic": 397,
-  "acwr": 1.1,
+  "acute": 587,
+  "chronic": 419,
+  "acwr": 1.4,
   "band": "optimal",
   "note": "Garmin pasma: <0.8 nizke, 0.8-1.4 optimalne, 1.5-1.9 vysoke, 2.0+ velmi vysoke. source=garmin -> Garmin Load Ratio, source=odhad -> vlastny vypocet."
  },
  "readiness_note": "readiness = ranna hodnota po prebudeni, readiness_now = posledna hodnota dna",
  "week_now": {
-  "km": 25.9,
-  "pace": "5:43",
-  "hr": 147,
-  "n": 4
+  "km": 35.9,
+  "pace": "5:52",
+  "hr": 146,
+  "n": 5
  },
  "week_prev": {
   "km": 23.1,
@@ -171,17 +172,6 @@
   }
  ],
  "hr_zones_by_activity": [
-  {
-   "d": "2026-08-22",
-   "s": "run",
-   "z": [
-    29,
-    73,
-    26,
-    786,
-    2852
-   ]
-  },
   {
    "d": "2026-08-23",
    "s": "bike",
@@ -830,6 +820,17 @@
     935,
     785
    ]
+  },
+  {
+   "d": "2026-12-05",
+   "s": "run",
+   "z": [
+    76,
+    3299,
+    376,
+    0,
+    0
+   ]
   }
  ],
  "day_of_week_pattern": [
@@ -859,9 +860,9 @@
    "load": 1409
   },
   {
-   "km": 488.9,
-   "n": 28,
-   "load": 2891
+   "km": 498.9,
+   "n": 29,
+   "load": 2958
   },
   {
    "km": 465.4,
@@ -2217,14 +2218,14 @@
   },
   {
    "date": "2026-12-05",
-   "vo2max": null,
-   "half_s": 6220,
+   "vo2max": 51.6,
+   "half_s": 6218,
    "time5k_s": 1259,
-   "time10k_s": 2710,
-   "endurance_score": 6347,
-   "hill_score": 52,
+   "time10k_s": 2708,
+   "endurance_score": 6348,
+   "hill_score": 53,
    "fitness_age": 24.00087100094728,
-   "load_ratio": 1.1
+   "load_ratio": 1.4
   }
  ],
  "gear": [],
@@ -2288,11 +2289,11 @@
   {
    "m": "2026-12",
    "swim": 0.0,
-   "run": 15,
+   "run": 25,
    "bike": 0,
    "hike": 0,
-   "elev": 119,
-   "n": 2
+   "elev": 196,
+   "n": 3
   },
   {
    "m": "2026-11",
@@ -2434,11 +2435,11 @@
   {
    "y": "2026",
    "swim": 4.4,
-   "run": 823,
+   "run": 833,
    "bike": 646,
    "hike": 107,
-   "elev": 19665,
-   "n": 131
+   "elev": 19742,
+   "n": 132
   },
   {
    "y": "2025",
@@ -2454,10 +2455,10 @@
  "counters": {
   "month": {
    "run": {
-    "km": 15.3,
-    "n": 2,
-    "elev": 119,
-    "time_s": 4585
+    "km": 25.3,
+    "n": 3,
+    "elev": 196,
+    "time_s": 8346
    },
    "bike": {
     "km": 0.0,
@@ -2480,10 +2481,10 @@
   },
   "year": {
    "run": {
-    "km": 823.0,
-    "n": 97,
-    "elev": 10236,
-    "time_s": 313623
+    "km": 833.0,
+    "n": 98,
+    "elev": 10313,
+    "time_s": 317384
    },
    "bike": {
     "km": 646.3,
@@ -5262,6 +5263,22 @@
    "elev_gain_m": 63.0,
    "cadence": 171.703125,
    "aerobic_te": 4.099999904632568,
+   "vo2max": 52.0
+  },
+  {
+   "id": 25300312747,
+   "date": "2026-12-05",
+   "type": "running",
+   "name": "Puchov Running",
+   "distance_m": 10034.650390625,
+   "duration_s": 3760.679931640625,
+   "moving_s": 3758.64599609375,
+   "avg_hr": 142.0,
+   "max_hr": 155.0,
+   "avg_speed_mps": 2.6679999828338623,
+   "elev_gain_m": 77.0,
+   "cadence": 170.875,
+   "aerobic_te": 3.200000047683716,
    "vo2max": 52.0
   }
  ],
@@ -8257,7 +8274,7 @@
    "bb_min": 29,
    "readiness": 64,
    "readiness_level": "MODERATE",
-   "readiness_now": 64,
+   "readiness_now": 60,
    "readiness_src": "morning",
    "rhr": 47.0,
    "steps": 3123,
