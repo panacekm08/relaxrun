@@ -1,7 +1,7 @@
 # Tréningový prehľad — Martin
 
-Synchronizované: 2026-12-06T13:49
-Vygenerované: 2026-12-06T13:49
+Synchronizované: 2026-12-06T23:29
+Vygenerované: 2026-12-06T23:29
 
 ## Cieľ
 - Cieľ polmaratónu: 1:45:00
@@ -23,8 +23,8 @@ Vygenerované: 2026-12-06T13:49
 - Priemerný spánok: 7:00:23
 - HRV: 71 ms
 - Pokojový tep: 46 bpm
-- Kroky: 10295 denne
-- Naposledy (2026-12-06): spánok 7:37:00, skóre 82, HRV 69, pripravenosť ráno 63 (moderate), aktuálne 63, stres 18
+- Kroky: 11656 denne
+- Naposledy (2026-12-06): spánok 7:37:00, skóre 82, HRV 69, pripravenosť ráno 63 (moderate), aktuálne 69, stres 27
 - Pripravenosť = ranná hodnota po prebudení (Garmin Training Readiness). Aktuálna počas dňa klesá s každou aktivitou.
 
 ### Posledných 14 dní po dňoch
@@ -44,12 +44,12 @@ Vygenerované: 2026-12-06T13:49
 | 2026-12-03 | 6:50:00 | 83 | 1:28:00 | 44:00 | 67 | 49 | 79 | 24 | 6855 |
 | 2026-12-04 | 6:47:51 | 88 | 1:44:00 | 1:11:00 | 74 | 44 | 87 | 25 | 13998 |
 | 2026-12-05 | 6:12:00 | 82 | 1:38:00 | 47:00 | 73 | 47 | 64 | 29 | 18409 |
-| 2026-12-06 | 7:37:00 | 82 | 1:54:00 | 49:00 | 69 | 49 | 63 | 18 | 407 |
+| 2026-12-06 | 7:37:00 | 82 | 1:54:00 | 49:00 | 69 | 49 | 63 | 27 | 9932 |
 
 ## Tréningová záťaž
 - Zdroj: Garmin Load Ratio (rovnaké číslo ako na hodinkách)
-- Akútna záťaž: 496
-- Chronická záťaž: 406
+- Akútna záťaž: 506
+- Chronická záťaž: 407
 - Load Ratio: 1.2 (optimálne)
 - Garmin pásma: pod 0,8 nízke · 0,8–1,4 optimálne · 1,5–1,9 vysoké · 2,0+ veľmi vysoké
 - Load Ratio meria len záťaž. O dennej forme viac povie ranná pripravenosť.
@@ -523,5 +523,5 @@ Stĺpce: datum,spanok,skore,hlboky,rem,lahky,hrv,pokojovy_tep,pripravenost_rano,
 2026-12-03,6:50:00,83,1:28:00,44:00,4:38:00,67,49,79,24,6855
 2026-12-04,6:47:51,88,1:44:00,1:11:00,3:53:00,74,44,87,25,13998
 2026-12-05,6:12:00,82,1:38:00,47:00,3:47:00,73,47,64,29,18409
-2026-12-06,7:37:00,82,1:54:00,49:00,4:54:00,69,49,63,18,407
+2026-12-06,7:37:00,82,1:54:00,49:00,4:54:00,69,49,63,27,9932
 ```

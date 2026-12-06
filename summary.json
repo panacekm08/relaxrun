@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T13:49",
+ "generated_at": "2026-12-06T23:29",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-06T13:49",
+  "synced_at": "2026-12-06T23:29",
   "race_predictions": {
    "time5k_s": 1263,
    "time10k_s": 2718,
@@ -16,25 +16,25 @@
   "training_status": "PRODUCTIVE_3",
   "garmin_load": {
    "ratio": 1.2,
-   "acute": 496,
-   "chronic": 406,
+   "acute": 506,
+   "chronic": 407,
    "status": "OPTIMAL",
-   "chronic_min": 324.8,
-   "chronic_max": 609.0,
+   "chronic_min": 325.6,
+   "chronic_max": 610.5,
    "raw": {
     "acwrPercent": 52,
     "acwrStatus": "OPTIMAL",
     "acwrStatusFeedback": "FEEDBACK_2",
-    "dailyTrainingLoadAcute": 496,
-    "maxTrainingLoadChronic": 609.0,
-    "minTrainingLoadChronic": 324.8,
-    "dailyTrainingLoadChronic": 406,
+    "dailyTrainingLoadAcute": 506,
+    "maxTrainingLoadChronic": 610.5,
+    "minTrainingLoadChronic": 325.6,
+    "dailyTrainingLoadChronic": 407,
     "dailyAcuteChronicWorkloadRatio": 1.2
    }
   },
   "endurance_score": 6342,
   "hill_score": 52,
-  "fitness_age": 24.00087100094728,
+  "fitness_age": 23.844691011486994,
   "garmin_prs": [
    {
     "key": "5k",
@@ -106,16 +106,16 @@
    },
    {
     "week": "2026-11-30",
-    "moderate": 51,
-    "vigorous": 179,
+    "moderate": 89,
+    "vigorous": 180,
     "goal": 150
    }
   ]
  },
  "training_load": {
   "source": "garmin",
-  "acute": 496,
-  "chronic": 406,
+  "acute": 506,
+  "chronic": 407,
   "acwr": 1.2,
   "band": "optimal",
   "note": "Garmin pasma: <0.8 nizke, 0.8-1.4 optimalne, 1.5-1.9 vysoke, 2.0+ velmi vysoke. source=garmin -> Garmin Load Ratio, source=odhad -> vlastny vypocet."
@@ -2234,7 +2234,7 @@
    "time10k_s": 2718,
    "endurance_score": 6342,
    "hill_score": 52,
-   "fitness_age": 24.00087100094728,
+   "fitness_age": 23.844691011486994,
    "load_ratio": 1.2
   }
  ],
@@ -2290,8 +2290,8 @@
   },
   {
    "week": "2026-11-30",
-   "moderate": 51,
-   "vigorous": 179,
+   "moderate": 89,
+   "vigorous": 180,
    "goal": 150
   }
  ],
@@ -5290,6 +5290,22 @@
    "cadence": 170.875,
    "aerobic_te": 3.200000047683716,
    "vo2max": 52.0
+  },
+  {
+   "id": 25312798151,
+   "date": "2026-12-06",
+   "type": "strength_training",
+   "name": "Strength",
+   "distance_m": null,
+   "duration_s": 3658.077880859375,
+   "moving_s": 3658.077880859375,
+   "avg_hr": 96.0,
+   "max_hr": 142.0,
+   "avg_speed_mps": null,
+   "elev_gain_m": null,
+   "cadence": null,
+   "aerobic_te": 0.5,
+   "vo2max": null
   }
  ],
  "wellness": [
@@ -8304,11 +8320,11 @@
    "bb_min": 16,
    "readiness": 63,
    "readiness_level": "MODERATE",
-   "readiness_now": 63,
+   "readiness_now": 69,
    "readiness_src": "morning",
    "rhr": 49.0,
-   "steps": 407,
-   "stress_avg": 18
+   "steps": 9932,
+   "stress_avg": 27
   }
  ]
 }
