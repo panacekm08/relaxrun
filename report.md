@@ -1,7 +1,7 @@
 # Tréningový prehľad — Martin
 
-Synchronizované: 2026-12-09T02:49
-Vygenerované: 2026-12-09T02:49
+Synchronizované: 2026-12-09T18:14
+Vygenerované: 2026-12-09T18:14
 
 ## Cieľ
 - Cieľ polmaratónu: 1:45:00
@@ -17,14 +17,14 @@ Vygenerované: 2026-12-09T02:49
 | Objem | 18.3 km | 29.9 km | -11.6 km |
 | Priemerné tempo | 5:41/km | 5:56/km | – |
 | Priemerný tep | 152 bpm | 144 bpm | +8 bpm |
-| Priemerný spánok | 6:35:27 | 7:24:13 | -49 min |
+| Priemerný spánok | 6:31:23 | 7:24:13 | -53 min |
 
 ## Regenerácia (priemer za 7 dní)
-- Priemerný spánok: 6:35:27
+- Priemerný spánok: 6:31:23
 - HRV: 70 ms
 - Pokojový tep: 47 bpm
-- Kroky: 11574 denne
-- Naposledy (2026-12-09): spánok –, skóre –, HRV –, pripravenosť ráno –, stres 14
+- Kroky: 10536 denne
+- Naposledy (2026-12-09): spánok 6:07:00, skóre 82, HRV 69, pripravenosť ráno 80 (high), aktuálne 80, stres 22
 - Pripravenosť = ranná hodnota po prebudení (Garmin Training Readiness). Aktuálna počas dňa klesá s každou aktivitou.
 
 ### Posledných 14 dní po dňoch
@@ -44,13 +44,13 @@ Vygenerované: 2026-12-09T02:49
 | 2026-12-06 | 7:37:00 | 82 | 1:54:00 | 49:00 | 69 | 49 | 63 | 27 | 9960 |
 | 2026-12-07 | 6:14:00 | 83 | 1:59:00 | 1:14:00 | 72 | 45 | 82 | 22 | 12135 |
 | 2026-12-08 | 5:51:51 | 76 | 2:13:00 | 1:04:00 | 64 | 48 | 76 | 28 | 8088 |
-| 2026-12-09 | – | – | – | – | – | 47 | – | 14 | – |
+| 2026-12-09 | 6:07:00 | 82 | 2:06:00 | 56:00 | 69 | 45 | 80 | 22 | 4310 |
 
 ## Tréningová záťaž
-- Zdroj: vlastný odhad z tepu a trvania aktivít (Garmin hodnota nebola dostupná)
-- Akútna záťaž (7 dní): 132
-- Chronická (týždenný priemer za 28 dní): 245
-- ACWR (odhad): 0.54 (nízke)
+- Zdroj: Garmin Load Ratio (rovnaké číslo ako na hodinkách)
+- Akútna záťaž: 257
+- Chronická záťaž: 367
+- Load Ratio: 0.7 (nízke)
 - Garmin pásma: pod 0,8 nízke · 0,8–1,4 optimálne · 1,5–1,9 vysoké · 2,0+ veľmi vysoké
 - Load Ratio meria len záťaž. O dennej forme viac povie ranná pripravenosť.
 
@@ -172,9 +172,9 @@ Všetkých 169 aktivít je v CSV nižšie (sekcia KOMPLETNÁ HISTÓRIA) a v súb
 
 ## Aktuálne hodnoty
 - VO2max: 51.6
-- Endurance score: –
-- Hill score: –
-- Stav tréningu podľa Garminu: –
+- Endurance score: 6338
+- Hill score: 52
+- Stav tréningu podľa Garminu: PRODUCTIVE_3
 
 ---
 
@@ -526,5 +526,5 @@ Stĺpce: datum,spanok,skore,hlboky,rem,lahky,hrv,pokojovy_tep,pripravenost_rano,
 2026-12-06,7:37:00,82,1:54:00,49:00,4:54:00,69,49,63,27,9960
 2026-12-07,6:14:00,83,1:59:00,1:14:00,3:01:00,72,45,82,22,12135
 2026-12-08,5:51:51,76,2:13:00,1:04:00,2:35:00,64,48,76,28,8088
-2026-12-09,,,,,,,47,,14,
+2026-12-09,6:07:00,82,2:06:00,56:00,3:05:00,69,45,80,22,4310
 ```

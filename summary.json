@@ -1,21 +1,40 @@
 {
- "generated_at": "2026-12-09T02:49",
+ "generated_at": "2026-12-09T18:14",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-09T02:49",
+  "synced_at": "2026-12-09T18:14",
   "race_predictions": {
    "time5k_s": 1265,
    "time10k_s": 2726,
    "half_s": 6261,
    "marathon_s": 13909
   },
-  "endurance_score": null,
-  "hill_score": null,
-  "fitness_age": 23.844691011486994,
+  "training_status": "PRODUCTIVE_3",
+  "garmin_load": {
+   "ratio": 0.7,
+   "acute": 257,
+   "chronic": 367,
+   "status": "LOW",
+   "chronic_min": 293.6,
+   "chronic_max": 550.5,
+   "raw": {
+    "acwrPercent": 29,
+    "acwrStatus": "LOW",
+    "acwrStatusFeedback": "FEEDBACK_1",
+    "dailyTrainingLoadAcute": 257,
+    "maxTrainingLoadChronic": 550.5,
+    "minTrainingLoadChronic": 293.6,
+    "dailyTrainingLoadChronic": 367,
+    "dailyAcuteChronicWorkloadRatio": 0.7
+   }
+  },
+  "endurance_score": 6338,
+  "hill_score": 52,
+  "fitness_age": 23.938474885651278,
   "garmin_prs": [
    {
     "key": "5k",
@@ -94,10 +113,10 @@
   ]
  },
  "training_load": {
-  "source": "odhad",
-  "acute": 132,
-  "chronic": 245,
-  "acwr": 0.54,
+  "source": "garmin",
+  "acute": 257,
+  "chronic": 367,
+  "acwr": 0.7,
   "band": "low",
   "note": "Garmin pasma: <0.8 nizke, 0.8-1.4 optimalne, 1.5-1.9 vysoke, 2.0+ velmi vysoke. source=garmin -> Garmin Load Ratio, source=odhad -> vlastny vypocet."
  },
@@ -2246,10 +2265,10 @@
    "half_s": 6261,
    "time5k_s": 1265,
    "time10k_s": 2726,
-   "endurance_score": null,
-   "hill_score": null,
-   "fitness_age": 23.844691011486994,
-   "load_ratio": null
+   "endurance_score": 6338,
+   "hill_score": 52,
+   "fitness_age": 23.938474885651278,
+   "load_ratio": 0.7
   }
  ],
  "gear": [],
@@ -8382,23 +8401,23 @@
   },
   {
    "date": "2026-12-09",
-   "sleep_s": null,
-   "sleep_score": null,
-   "deep_s": null,
-   "light_s": null,
-   "rem_s": null,
-   "awake_s": null,
-   "hrv_last_night": null,
-   "hrv_status": null,
-   "bb_max": 48,
+   "sleep_s": 22020,
+   "sleep_score": 82,
+   "deep_s": 7560,
+   "light_s": 11100,
+   "rem_s": 3360,
+   "awake_s": 360,
+   "hrv_last_night": 69,
+   "hrv_status": "BALANCED",
+   "bb_max": 89,
    "bb_min": 26,
-   "readiness": null,
-   "readiness_now": null,
-   "readiness_level": null,
-   "readiness_src": "none",
-   "rhr": 47.0,
-   "steps": null,
-   "stress_avg": 14
+   "readiness": 80,
+   "readiness_level": "HIGH",
+   "readiness_now": 80,
+   "readiness_src": "morning",
+   "rhr": 45.0,
+   "steps": 4310,
+   "stress_avg": 22
   }
  ]
 }
