@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-12T08:53",
+ "generated_at": "2026-12-12T19:56",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-12T08:53",
+  "synced_at": "2026-12-12T19:56",
   "race_predictions": {
    "time5k_s": 1263,
    "time10k_s": 2720,
@@ -8541,8 +8541,8 @@
    "readiness_now": 59,
    "readiness_src": "morning",
    "rhr": 50.0,
-   "steps": 919,
-   "stress_avg": 24
+   "steps": 11871,
+   "stress_avg": 29
   }
  ]
 }

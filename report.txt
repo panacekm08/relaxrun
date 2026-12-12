@@ -1,7 +1,7 @@
 # Tréningový prehľad — Martin
 
-Synchronizované: 2026-12-12T08:53
-Vygenerované: 2026-12-12T08:53
+Synchronizované: 2026-12-12T19:56
+Vygenerované: 2026-12-12T19:56
 
 ## Cieľ
 - Cieľ polmaratónu: 1:45:00
@@ -23,8 +23,8 @@ Vygenerované: 2026-12-12T08:53
 - Priemerný spánok: 6:28:50
 - HRV: 67 ms
 - Pokojový tep: 47 bpm
-- Kroky: 9360 denne
-- Naposledy (2026-12-12): spánok 6:31:00, skóre 77, HRV 62, pripravenosť ráno 59 (moderate), aktuálne 59, stres 24
+- Kroky: 10925 denne
+- Naposledy (2026-12-12): spánok 6:31:00, skóre 77, HRV 62, pripravenosť ráno 59 (moderate), aktuálne 59, stres 29
 - Pripravenosť = ranná hodnota po prebudení (Garmin Training Readiness). Aktuálna počas dňa klesá s každou aktivitou.
 
 ### Posledných 14 dní po dňoch
@@ -44,7 +44,7 @@ Vygenerované: 2026-12-12T08:53
 | 2026-12-09 | 6:07:00 | 82 | 2:06:00 | 56:00 | 69 | 45 | 80 | 24 | 12882 |
 | 2026-12-10 | 6:30:00 | 75 | 1:52:00 | 35:00 | 70 | 45 | 68 | 30 | 12731 |
 | 2026-12-11 | 6:31:00 | 84 | 1:28:00 | 1:15:00 | 65 | 48 | 55 | 34 | 8808 |
-| 2026-12-12 | 6:31:00 | 77 | 1:26:00 | 42:00 | 62 | 50 | 59 | 24 | 919 |
+| 2026-12-12 | 6:31:00 | 77 | 1:26:00 | 42:00 | 62 | 50 | 59 | 29 | 11871 |
 
 ## Tréningová záťaž
 - Zdroj: Garmin Load Ratio (rovnaké číslo ako na hodinkách)
@@ -531,5 +531,5 @@ Stĺpce: datum,spanok,skore,hlboky,rem,lahky,hrv,pokojovy_tep,pripravenost_rano,
 2026-12-09,6:07:00,82,2:06:00,56:00,3:05:00,69,45,80,24,12882
 2026-12-10,6:30:00,75,1:52:00,35:00,4:03:00,70,45,68,30,12731
 2026-12-11,6:31:00,84,1:28:00,1:15:00,3:48:00,65,48,55,34,8808
-2026-12-12,6:31:00,77,1:26:00,42:00,4:23:00,62,50,59,24,919
+2026-12-12,6:31:00,77,1:26:00,42:00,4:23:00,62,50,59,29,11871
 ```
