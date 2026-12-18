@@ -1,7 +1,7 @@
 # Tréningový prehľad — Martin
 
-Synchronizované: 2026-12-18T21:31
-Vygenerované: 2026-12-18T21:31
+Synchronizované: 2026-12-18T21:59
+Vygenerované: 2026-12-18T21:59
 
 ## Cieľ
 - Cieľ polmaratónu: 1:45:00
