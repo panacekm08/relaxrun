@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T21:59",
+ "generated_at": "2026-12-18T22:19",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-18T21:59",
+  "synced_at": "2026-12-18T22:19",
   "race_predictions": {
    "time5k_s": 1270,
    "time10k_s": 2731,
@@ -168,6 +168,50 @@
    "time": "1598 m",
    "pace": "–",
    "note": "27.2 km, 5:07:06"
+  }
+ ],
+ "strength": [
+  {
+   "d": "2026-12-18",
+   "t": 3447,
+   "hr": 104,
+   "load": 21.8,
+   "sets": [
+    {
+     "c": "CARDIO",
+     "n": "JUMP_ROPE",
+     "r": 3,
+     "kg": null
+    }
+   ]
+  },
+  {
+   "d": "2026-12-06",
+   "t": 3658,
+   "hr": 96,
+   "load": 20.3,
+   "sets": [
+    {
+     "c": "PUSH_UP",
+     "n": null,
+     "r": 4,
+     "kg": null
+    }
+   ]
+  },
+  {
+   "d": "2025-11-16",
+   "t": 3304,
+   "hr": 103,
+   "load": 20.2,
+   "sets": [
+    {
+     "c": "UNKNOWN",
+     "n": null,
+     "r": 8,
+     "kg": null
+    }
+   ]
   }
  ],
  "hr_zones_by_activity": [
@@ -855,8 +899,8 @@
   },
   {
    "km": 220.6,
-   "n": 17,
-   "load": 1409
+   "n": 18,
+   "load": 1431
   },
   {
    "km": 498.9,
@@ -865,8 +909,8 @@
   },
   {
    "km": 474.0,
-   "n": 29,
-   "load": 2353
+   "n": 31,
+   "load": 2394
   }
  ],
  "fitness_history": [
