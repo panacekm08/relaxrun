@@ -1,7 +1,7 @@
 # Tréningový prehľad — Martin
 
-Synchronizované: 2026-12-18T22:19
-Vygenerované: 2026-12-18T22:19
+Synchronizované: 2026-12-18T22:22
+Vygenerované: 2026-12-18T22:22
 
 ## Cieľ
 - Cieľ polmaratónu: 1:45:00
@@ -89,19 +89,9 @@ Vygenerované: 2026-12-18T22:19
 
 | Dátum | Trvanie | Tep | Sérií | Opakovaní | Objem (kg × opak.) |
 |---|---|---|---|---|---|
-| 2026-12-18 | 57:27 | 104 | 1 | 3 | – |
-| 2026-12-06 | 1:00:58 | 96 | 1 | 4 | – |
-| 2025-11-16 | 55:04 | 103 | 1 | 8 | – |
-
-### Cviky (posledných 10 tréningov)
-
-Stĺpce: datum,kategoria,cvik,opakovania,vaha_kg
-
-```csv
-2026-12-18,CARDIO,JUMP_ROPE,3,
-2026-12-06,PUSH_UP,,4,
-2025-11-16,UNKNOWN,,8,
-```
+| 2026-12-18 | 57:27 | 104 | – | – | – |
+| 2026-12-06 | 1:00:58 | 96 | – | – | – |
+| 2025-11-16 | 55:04 | 103 | – | – | – |
 
 ## Osobné rekordy
 
