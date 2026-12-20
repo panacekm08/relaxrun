@@ -1,37 +1,35 @@
 # Tréningový prehľad — Martin
 
-Synchronizované: 2026-12-19T20:24
-Vygenerované: 2026-12-19T20:24
+Synchronizované: 2026-12-20T10:18
+Vygenerované: 2026-12-20T10:18
 
 ## Cieľ
 - Cieľ polmaratónu: 1:45:00
-- Garmin predikcia polmaratónu: 1:44:40
-- Rozdiel: −0:20 (pod cieľom)
-- Ďalšie predikcie: 5 km 21:11, 10 km 45:34, maratón 3:52:35
+- Garmin predikcia polmaratónu: 1:45:00
+- Rozdiel: −– (pod cieľom)
+- Ďalšie predikcie: 5 km 21:16, 10 km 45:45, maratón 3:53:18
 
 ## Posledných 7 dní vs. predchádzajúcich 7 (behy)
 
 | Metrika | Posledných 7 dní | Predchádzajúcich 7 | Zmena |
 |---|---|---|---|
-| Počet behov | 1 | 2 | -1 |
-| Objem | 8.6 km | 14.0 km | -5.4 km |
-| Priemerné tempo | 5:54/km | 5:27/km | – |
-| Priemerný tep | 149 bpm | 157 bpm | -8 bpm |
-| Priemerný spánok | 6:49:40 | 6:28:50 | +21 min |
+| Počet behov | 0 | 3 | -3 |
+| Objem | 0.0 km | 22.6 km | -22.6 km |
+| Priemerné tempo | –/km | 5:37/km | – |
+| Priemerný spánok | 7:05:06 | 6:26:42 | +38 min |
 
 ## Regenerácia (priemer za 7 dní)
-- Priemerný spánok: 6:49:40
+- Priemerný spánok: 7:05:06
 - HRV: 74 ms
 - Pokojový tep: 45 bpm
-- Kroky: 7871 denne
-- Naposledy (2026-12-19): spánok 6:45:00, skóre 91, HRV 68, pripravenosť ráno 100 (prime), aktuálne 100, stres 28
+- Kroky: 5802 denne
+- Naposledy (2026-12-20): spánok 9:10:00, skóre 90, HRV 69, pripravenosť ráno 100 (prime), aktuálne 100, stres 18
 - Pripravenosť = ranná hodnota po prebudení (Garmin Training Readiness). Aktuálna počas dňa klesá s každou aktivitou.
 
 ### Posledných 14 dní po dňoch
 
 | Dátum | Spánok | Skóre | Hlboký | REM | HRV | Pokoj. tep | Pripravenosť ráno | Stres | Kroky |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 | 7:37:00 | 82 | 1:54:00 | 49:00 | 69 | 49 | 63 | 27 | 9960 |
 | 2026-12-07 | 6:14:00 | 83 | 1:59:00 | 1:14:00 | 72 | 45 | 82 | 22 | 12135 |
 | 2026-12-08 | 5:51:51 | 76 | 2:13:00 | 1:04:00 | 64 | 48 | 76 | 28 | 8088 |
 | 2026-12-09 | 6:07:00 | 82 | 2:06:00 | 56:00 | 69 | 45 | 80 | 24 | 12882 |
@@ -44,13 +42,14 @@ Vygenerované: 2026-12-19T20:24
 | 2026-12-16 | 6:28:23 | 91 | 1:37:00 | 2:05:00 | 84 | 43 | 100 | 23 | 7329 |
 | 2026-12-17 | 6:50:00 | 95 | 2:08:00 | 1:43:00 | 78 | 45 | 100 | 24 | 7948 |
 | 2026-12-18 | 6:16:00 | 87 | 1:23:00 | 1:48:00 | 76 | 45 | 100 | 25 | 8593 |
-| 2026-12-19 | 6:45:00 | 91 | 1:30:00 | 1:51:00 | 68 | 45 | 100 | 28 | 9496 |
+| 2026-12-19 | 6:45:00 | 91 | 1:30:00 | 1:51:00 | 68 | 45 | 100 | 28 | 11378 |
+| 2026-12-20 | 9:10:00 | 90 | 1:43:00 | 2:03:00 | 69 | 47 | 100 | 18 | 73 |
 
 ## Tréningová záťaž
 - Zdroj: Garmin Load Ratio (rovnaké číslo ako na hodinkách)
-- Akútna záťaž: 105
-- Chronická záťaž: 332
-- Load Ratio: 0.3 (nízke)
+- Akútna záťaž: 62
+- Chronická záťaž: 319
+- Load Ratio: 0.1 (nízke)
 - Garmin pásma: pod 0,8 nízke · 0,8–1,4 optimálne · 1,5–1,9 vysoké · 2,0+ veľmi vysoké
 - Load Ratio meria len záťaž. O dennej forme viac povie ranná pripravenosť.
 
@@ -63,7 +62,7 @@ Vygenerované: 2026-12-19T20:24
 | Túra | 0.0 km / 0× | 106.8 km / 15× |
 | Plávanie | 0.0 km / 0× | 4.4 km / 5× |
 
-- Uplynulo 19 z 31 dní mesiaca, 353 z 365 dní roka
+- Uplynulo 20 z 31 dní mesiaca, 354 z 365 dní roka
 - Sledované ciele: beh 100 km/mesiac a 1000 km/rok, bike rovnako (dajú sa zmeniť v dashboarde)
 
 ## Tepové zóny
@@ -180,7 +179,7 @@ Všetkých 172 aktivít je v CSV nižšie (sekcia KOMPLETNÁ HISTÓRIA) a v súb
 
 ## Aktuálne hodnoty
 - VO2max: 51.1
-- Endurance score: 6323
+- Endurance score: 6308
 - Hill score: 51
 - Stav tréningu podľa Garminu: RECOVERY_2
 
@@ -369,7 +368,7 @@ Stĺpce: datum,sport,km,cas,tempo_alebo_rychlost,tep,max_tep,prevysenie_m,kadenc
 2026-12-13,run,8.61,50:50,5:54/km,149,166,52,168,3.4
 ```
 
-## Wellness po dňoch (174)
+## Wellness po dňoch (175)
 
 Stĺpce: datum,spanok,skore,hlboky,rem,lahky,hrv,pokojovy_tep,pripravenost_rano,stres,kroky
 
@@ -547,5 +546,6 @@ Stĺpce: datum,spanok,skore,hlboky,rem,lahky,hrv,pokojovy_tep,pripravenost_rano,
 2026-12-16,6:28:23,91,1:37:00,2:05:00,2:47:00,84,43,100,23,7329
 2026-12-17,6:50:00,95,2:08:00,1:43:00,2:59:00,78,45,100,24,7948
 2026-12-18,6:16:00,87,1:23:00,1:48:00,3:05:00,76,45,100,25,8593
-2026-12-19,6:45:00,91,1:30:00,1:51:00,3:24:00,68,45,100,28,9496
+2026-12-19,6:45:00,91,1:30:00,1:51:00,3:24:00,68,45,100,28,11378
+2026-12-20,9:10:00,90,1:43:00,2:03:00,5:24:00,69,47,100,18,73
 ```
