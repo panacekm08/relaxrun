@@ -1,38 +1,39 @@
 {
- "generated_at": "2026-12-20T10:18",
+ "generated_at": "2026-12-20T20:37",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-20T10:18",
+  "synced_at": "2026-12-20T20:37",
   "race_predictions": {
-   "time5k_s": 1276,
-   "time10k_s": 2745,
-   "half_s": 6300,
-   "marathon_s": 13998
+   "time5k_s": 1273,
+   "time10k_s": 2727,
+   "half_s": 6257,
+   "marathon_s": 13970
   },
-  "training_status": "RECOVERY_2",
+  "vo2max": 50.8,
+  "training_status": "MAINTAINING_2",
   "garmin_load": {
-   "ratio": 0.1,
-   "acute": 62,
-   "chronic": 319,
-   "status": "LOW",
-   "chronic_min": 255.20000000000002,
-   "chronic_max": 478.5,
+   "ratio": 0.8,
+   "acute": 301,
+   "chronic": 362,
+   "status": "OPTIMAL",
+   "chronic_min": 289.6,
+   "chronic_max": 543.0,
    "raw": {
-    "acwrPercent": 4,
-    "acwrStatus": "LOW",
-    "acwrStatusFeedback": "FEEDBACK_1",
-    "dailyTrainingLoadAcute": 62,
-    "maxTrainingLoadChronic": 478.5,
-    "minTrainingLoadChronic": 255.20000000000002,
-    "dailyTrainingLoadChronic": 319,
-    "dailyAcuteChronicWorkloadRatio": 0.1
+    "acwrPercent": 33,
+    "acwrStatus": "OPTIMAL",
+    "acwrStatusFeedback": "FEEDBACK_2",
+    "dailyTrainingLoadAcute": 301,
+    "maxTrainingLoadChronic": 543.0,
+    "minTrainingLoadChronic": 289.6,
+    "dailyTrainingLoadChronic": 362,
+    "dailyAcuteChronicWorkloadRatio": 0.8
    }
   },
-  "endurance_score": 6308,
+  "endurance_score": 6318,
   "hill_score": 51,
   "fitness_age": 25.68054014184327,
   "garmin_prs": [
@@ -106,26 +107,26 @@
    },
    {
     "week": "2026-12-14",
-    "moderate": 34,
-    "vigorous": 10,
+    "moderate": 36,
+    "vigorous": 98,
     "goal": 150
    }
   ]
  },
  "training_load": {
   "source": "garmin",
-  "acute": 62,
-  "chronic": 319,
-  "acwr": 0.1,
-  "band": "low",
+  "acute": 301,
+  "chronic": 362,
+  "acwr": 0.8,
+  "band": "optimal",
   "note": "Garmin pasma: <0.8 nizke, 0.8-1.4 optimalne, 1.5-1.9 vysoke, 2.0+ velmi vysoke. source=garmin -> Garmin Load Ratio, source=odhad -> vlastny vypocet."
  },
  "readiness_note": "readiness = ranna hodnota po prebudeni, readiness_now = posledna hodnota dna",
  "week_now": {
-  "km": 0.0,
-  "pace": "–",
-  "hr": null,
-  "n": 0
+  "km": 15.1,
+  "pace": "5:38",
+  "hr": 159,
+  "n": 1
  },
  "week_prev": {
   "km": 22.6,
@@ -194,17 +195,6 @@
   }
  ],
  "hr_zones_by_activity": [
-  {
-   "d": "2026-08-28",
-   "s": "run",
-   "z": [
-    62,
-    1983,
-    1092,
-    180,
-    0
-   ]
-  },
   {
    "d": "2026-08-30",
    "s": "run",
@@ -853,6 +843,17 @@
     232,
     0
    ]
+  },
+  {
+   "d": "2026-12-20",
+   "s": "run",
+   "z": [
+    24,
+    314,
+    2253,
+    1813,
+    694
+   ]
   }
  ],
  "day_of_week_pattern": [
@@ -887,9 +888,9 @@
    "load": 2958
   },
   {
-   "km": 474.0,
-   "n": 31,
-   "load": 2394
+   "km": 489.1,
+   "n": 32,
+   "load": 2519
   }
  ],
  "fitness_history": [
@@ -2372,14 +2373,14 @@
   },
   {
    "date": "2026-12-20",
-   "vo2max": null,
-   "half_s": 6300,
-   "time5k_s": 1276,
-   "time10k_s": 2745,
-   "endurance_score": 6308,
+   "vo2max": 50.8,
+   "half_s": 6257,
+   "time5k_s": 1273,
+   "time10k_s": 2727,
+   "endurance_score": 6318,
    "hill_score": 51,
    "fitness_age": 25.68054014184327,
-   "load_ratio": 0.1
+   "load_ratio": 0.8
   }
  ],
  "gear": [],
@@ -2434,8 +2435,8 @@
   },
   {
    "week": "2026-12-14",
-   "moderate": 34,
-   "vigorous": 10,
+   "moderate": 36,
+   "vigorous": 98,
    "goal": 150
   }
  ],
@@ -2443,11 +2444,11 @@
   {
    "m": "2026-12",
    "swim": 0.0,
-   "run": 48,
+   "run": 63,
    "bike": 0,
    "hike": 0,
-   "elev": 358,
-   "n": 6
+   "elev": 470,
+   "n": 7
   },
   {
    "m": "2026-11",
@@ -2589,11 +2590,11 @@
   {
    "y": "2026",
    "swim": 4.4,
-   "run": 856,
+   "run": 871,
    "bike": 646,
    "hike": 107,
-   "elev": 19904,
-   "n": 135
+   "elev": 20016,
+   "n": 136
   },
   {
    "y": "2025",
@@ -2609,10 +2610,10 @@
  "counters": {
   "month": {
    "run": {
-    "km": 48.0,
-    "n": 6,
-    "elev": 358,
-    "time_s": 15988
+    "km": 63.1,
+    "n": 7,
+    "elev": 470,
+    "time_s": 21100
    },
    "bike": {
     "km": 0.0,
@@ -2635,10 +2636,10 @@
   },
   "year": {
    "run": {
-    "km": 855.6,
-    "n": 101,
-    "elev": 10475,
-    "time_s": 325025
+    "km": 870.7,
+    "n": 102,
+    "elev": 10587,
+    "time_s": 330137
    },
    "bike": {
     "km": 646.3,
@@ -5514,6 +5515,22 @@
    "cadence": null,
    "aerobic_te": 1.100000023841858,
    "vo2max": null
+  },
+  {
+   "id": 25453293045,
+   "date": "2026-12-20",
+   "type": "running",
+   "name": "Kromeriz Running",
+   "distance_m": 15104.150390625,
+   "duration_s": 5112.10400390625,
+   "moving_s": 5109.824951171875,
+   "avg_hr": 159.0,
+   "max_hr": 178.0,
+   "avg_speed_mps": 2.9549999237060547,
+   "elev_gain_m": 112.0,
+   "cadence": 172.125,
+   "aerobic_te": 4.400000095367432,
+   "vo2max": 51.0
   }
  ],
  "wellness": [
@@ -8808,11 +8825,11 @@
    "bb_min": 26,
    "readiness": 100,
    "readiness_level": "PRIME",
-   "readiness_now": 100,
+   "readiness_now": 28,
    "readiness_src": "morning",
    "rhr": 47.0,
-   "steps": 73,
-   "stress_avg": 18
+   "steps": 20465,
+   "stress_avg": 29
   }
  ]
 }
