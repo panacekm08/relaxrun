@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-24T22:04",
+ "generated_at": "2026-12-25T11:42",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-24T22:04",
+  "synced_at": "2026-12-25T11:42",
   "race_predictions": {
-   "time5k_s": 1281,
-   "time10k_s": 2742,
-   "half_s": 6290,
-   "marathon_s": 14034
+   "time5k_s": 1287,
+   "time10k_s": 2754,
+   "half_s": 6310,
+   "marathon_s": 14081
   },
   "training_status": "UNPRODUCTIVE_4",
   "garmin_load": {
-   "ratio": 0.6,
-   "acute": 207,
-   "chronic": 315,
+   "ratio": 0.5,
+   "acute": 173,
+   "chronic": 299,
    "status": "LOW",
-   "chronic_min": 252.0,
-   "chronic_max": 472.5,
+   "chronic_min": 239.20000000000002,
+   "chronic_max": 448.5,
    "raw": {
-    "acwrPercent": 25,
+    "acwrPercent": 20,
     "acwrStatus": "LOW",
     "acwrStatusFeedback": "FEEDBACK_1",
-    "dailyTrainingLoadAcute": 207,
-    "maxTrainingLoadChronic": 472.5,
-    "minTrainingLoadChronic": 252.0,
-    "dailyTrainingLoadChronic": 315,
-    "dailyAcuteChronicWorkloadRatio": 0.6
+    "dailyTrainingLoadAcute": 173,
+    "maxTrainingLoadChronic": 448.5,
+    "minTrainingLoadChronic": 239.20000000000002,
+    "dailyTrainingLoadChronic": 299,
+    "dailyAcuteChronicWorkloadRatio": 0.5
    }
   },
-  "endurance_score": 6296,
+  "endurance_score": 6280,
   "hill_score": 51,
   "fitness_age": 26.550747799921123,
   "garmin_prs": [
@@ -107,16 +107,16 @@
    {
     "week": "2026-12-21",
     "moderate": 0,
-    "vigorous": 47,
+    "vigorous": 49,
     "goal": 150
    }
   ]
  },
  "training_load": {
   "source": "garmin",
-  "acute": 207,
-  "chronic": 315,
-  "acwr": 0.6,
+  "acute": 173,
+  "chronic": 299,
+  "acwr": 0.5,
   "band": "low",
   "note": "Garmin pasma: <0.8 nizke, 0.8-1.4 optimalne, 1.5-1.9 vysoke, 2.0+ velmi vysoke. source=garmin -> Garmin Load Ratio, source=odhad -> vlastny vypocet."
  },
@@ -2424,6 +2424,17 @@
    "hill_score": 51,
    "fitness_age": 26.550747799921123,
    "load_ratio": 0.6
+  },
+  {
+   "date": "2026-12-25",
+   "vo2max": null,
+   "half_s": 6310,
+   "time5k_s": 1287,
+   "time10k_s": 2754,
+   "endurance_score": 6280,
+   "hill_score": 51,
+   "fitness_age": 26.550747799921123,
+   "load_ratio": 0.5
   }
  ],
  "gear": [],
@@ -2479,7 +2490,7 @@
   {
    "week": "2026-12-21",
    "moderate": 0,
-   "vigorous": 47,
+   "vigorous": 49,
    "goal": 150
   }
  ],
@@ -2705,9 +2716,9 @@
   },
   "month_label": "2026-12",
   "year_label": "2026",
-  "day_of_month": 24,
+  "day_of_month": 25,
   "days_in_month": 31,
-  "day_of_year": 358,
+  "day_of_year": 359,
   "days_in_year": 365
  },
  "activities": [
@@ -8961,14 +8972,34 @@
    "hrv_last_night": 73,
    "hrv_status": "BALANCED",
    "bb_max": 88,
-   "bb_min": 25,
+   "bb_min": 15,
    "readiness": 89,
    "readiness_level": "HIGH",
    "readiness_now": 89,
    "readiness_src": "morning",
    "rhr": 49.0,
-   "steps": 7106,
-   "stress_avg": 19
+   "steps": 8813,
+   "stress_avg": 27
+  },
+  {
+   "date": "2026-12-25",
+   "sleep_s": 21720,
+   "sleep_score": 77,
+   "deep_s": 4860,
+   "light_s": 13860,
+   "rem_s": 3000,
+   "awake_s": 420,
+   "hrv_last_night": 66,
+   "hrv_status": "BALANCED",
+   "bb_max": 64,
+   "bb_min": 12,
+   "readiness": 79,
+   "readiness_level": "HIGH",
+   "readiness_now": 79,
+   "readiness_src": "morning",
+   "rhr": 51.0,
+   "steps": 1067,
+   "stress_avg": 23
   }
  ]
 }

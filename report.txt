@@ -1,13 +1,13 @@
 # Tréningový prehľad — Martin
 
-Synchronizované: 2026-12-24T22:04
-Vygenerované: 2026-12-24T22:04
+Synchronizované: 2026-12-25T11:42
+Vygenerované: 2026-12-25T11:42
 
 ## Cieľ
 - Cieľ polmaratónu: 1:45:00
-- Garmin predikcia polmaratónu: 1:44:50
-- Rozdiel: −0:10 (pod cieľom)
-- Ďalšie predikcie: 5 km 21:21, 10 km 45:42, maratón 3:53:54
+- Garmin predikcia polmaratónu: 1:45:10
+- Rozdiel: +0:10 (nad cieľom)
+- Ďalšie predikcie: 5 km 21:27, 10 km 45:54, maratón 3:54:41
 
 ## Posledných 7 dní vs. predchádzajúcich 7 (behy)
 
@@ -17,21 +17,20 @@ Vygenerované: 2026-12-24T22:04
 | Objem | 22.2 km | 8.6 km | +13.6 km |
 | Priemerné tempo | 5:56/km | 5:54/km | – |
 | Priemerný tep | 148 bpm | 149 bpm | -1 bpm |
-| Priemerný spánok | 6:47:45 | 6:49:49 | -2 min |
+| Priemerný spánok | 6:45:45 | 6:47:40 | -2 min |
 
 ## Regenerácia (priemer za 7 dní)
-- Priemerný spánok: 6:47:45
-- HRV: 71 ms
+- Priemerný spánok: 6:45:45
+- HRV: 70 ms
 - Pokojový tep: 48 bpm
-- Kroky: 11132 denne
-- Naposledy (2026-12-24): spánok 6:31:00, skóre 88, HRV 73, pripravenosť ráno 89 (high), aktuálne 89, stres 19
+- Kroky: 10300 denne
+- Naposledy (2026-12-25): spánok 6:02:00, skóre 77, HRV 66, pripravenosť ráno 79 (high), aktuálne 79, stres 23
 - Pripravenosť = ranná hodnota po prebudení (Garmin Training Readiness). Aktuálna počas dňa klesá s každou aktivitou.
 
 ### Posledných 14 dní po dňoch
 
 | Dátum | Spánok | Skóre | Hlboký | REM | HRV | Pokoj. tep | Pripravenosť ráno | Stres | Kroky |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-11 | 6:31:00 | 84 | 1:28:00 | 1:15:00 | 65 | 48 | 55 | 34 | 8808 |
 | 2026-12-12 | 6:31:00 | 77 | 1:26:00 | 42:00 | 62 | 50 | 59 | 33 | 14074 |
 | 2026-12-13 | 7:22:00 | 94 | 2:00:00 | 1:32:00 | 70 | 48 | 83 | 31 | 16443 |
 | 2026-12-14 | 6:41:20 | 82 | 1:28:00 | 57:00 | 76 | 46 | 72 | 13 | 97 |
@@ -44,13 +43,14 @@ Vygenerované: 2026-12-24T22:04
 | 2026-12-21 | 5:57:00 | 73 | 1:03:00 | 48:00 | 66 | 49 | 28 | 30 | 13401 |
 | 2026-12-22 | 6:20:17 | 85 | 1:42:00 | 1:12:00 | 71 | 50 | 56 | 30 | 8653 |
 | 2026-12-23 | 6:35:00 | 89 | 1:23:00 | 1:36:00 | 76 | 48 | 81 | 25 | 7722 |
-| 2026-12-24 | 6:31:00 | 88 | 1:32:00 | 1:50:00 | 73 | 49 | 89 | 19 | 7106 |
+| 2026-12-24 | 6:31:00 | 88 | 1:32:00 | 1:50:00 | 73 | 49 | 89 | 27 | 8813 |
+| 2026-12-25 | 6:02:00 | 77 | 1:21:00 | 50:00 | 66 | 51 | 79 | 23 | 1067 |
 
 ## Tréningová záťaž
 - Zdroj: Garmin Load Ratio (rovnaké číslo ako na hodinkách)
-- Akútna záťaž: 207
-- Chronická záťaž: 315
-- Load Ratio: 0.6 (nízke)
+- Akútna záťaž: 173
+- Chronická záťaž: 299
+- Load Ratio: 0.5 (nízke)
 - Garmin pásma: pod 0,8 nízke · 0,8–1,4 optimálne · 1,5–1,9 vysoké · 2,0+ veľmi vysoké
 - Load Ratio meria len záťaž. O dennej forme viac povie ranná pripravenosť.
 
@@ -63,7 +63,7 @@ Vygenerované: 2026-12-24T22:04
 | Túra | 0.0 km / 0× | 106.8 km / 15× |
 | Plávanie | 0.0 km / 0× | 4.4 km / 5× |
 
-- Uplynulo 24 z 31 dní mesiaca, 358 z 365 dní roka
+- Uplynulo 25 z 31 dní mesiaca, 359 z 365 dní roka
 - Sledované ciele: beh 100 km/mesiac a 1000 km/rok, bike rovnako (dajú sa zmeniť v dashboarde)
 
 ## Tepové zóny
@@ -72,9 +72,9 @@ Vygenerované: 2026-12-24T22:04
 
 | Šport | Z1 | Z2 | Z3 | Z4 | Z5 | Celkom |
 |---|---|---|---|---|---|---|
-| Beh | 12 % | 36 % | 22 % | 16 % | 14 % | 9:26:36 |
+| Beh | 11 % | 36 % | 22 % | 16 % | 14 % | 8:54:00 |
 | Túra | 100 % | 0 % | 0 % | 0 % | 0 % | 2:55 |
-| **Všetko** | 12 % | 36 % | 22 % | 16 % | 14 % | 9:29:31 |
+| **Všetko** | 12 % | 36 % | 22 % | 16 % | 14 % | 8:56:55 |
 
 ### Posledných 90 dní
 
@@ -180,7 +180,7 @@ Všetkých 174 aktivít je v CSV nižšie (sekcia KOMPLETNÁ HISTÓRIA) a v súb
 
 ## Aktuálne hodnoty
 - VO2max: 50.8
-- Endurance score: 6296
+- Endurance score: 6280
 - Hill score: 51
 - Stav tréningu podľa Garminu: UNPRODUCTIVE_4
 
@@ -371,7 +371,7 @@ Stĺpce: datum,sport,km,cas,tempo_alebo_rychlost,tep,max_tep,prevysenie_m,kadenc
 2026-12-21,run,7.08,46:15,6:32/km,138,154,61,166,2.8
 ```
 
-## Wellness po dňoch (179)
+## Wellness po dňoch (180)
 
 Stĺpce: datum,spanok,skore,hlboky,rem,lahky,hrv,pokojovy_tep,pripravenost_rano,stres,kroky
 
@@ -554,5 +554,6 @@ Stĺpce: datum,spanok,skore,hlboky,rem,lahky,hrv,pokojovy_tep,pripravenost_rano,
 2026-12-21,5:57:00,73,1:03:00,48:00,4:06:00,66,49,28,30,13401
 2026-12-22,6:20:17,85,1:42:00,1:12:00,3:27:00,71,50,56,30,8653
 2026-12-23,6:35:00,89,1:23:00,1:36:00,3:36:00,76,48,81,25,7722
-2026-12-24,6:31:00,88,1:32:00,1:50:00,3:09:00,73,49,89,19,7106
+2026-12-24,6:31:00,88,1:32:00,1:50:00,3:09:00,73,49,89,27,8813
+2026-12-25,6:02:00,77,1:21:00,50:00,3:51:00,66,51,79,23,1067
 ```
