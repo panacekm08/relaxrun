@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-27T21:30",
+ "generated_at": "2026-12-28T13:33",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-27T21:30",
+  "synced_at": "2026-12-28T13:33",
   "race_predictions": {
    "time5k_s": 1272,
-   "time10k_s": 2719,
-   "half_s": 6210,
-   "marathon_s": 13898
+   "time10k_s": 2720,
+   "half_s": 6218,
+   "marathon_s": 13919
   },
-  "training_status": "OVERREACHING_1",
+  "training_status": "UNPRODUCTIVE_4",
   "garmin_load": {
-   "ratio": 1.6,
-   "acute": 656,
-   "chronic": 389,
-   "status": "HIGH",
-   "chronic_min": 311.20000000000005,
-   "chronic_max": 583.5,
+   "ratio": 1.4,
+   "acute": 560,
+   "chronic": 380,
+   "status": "OPTIMAL",
+   "chronic_min": 304.0,
+   "chronic_max": 570.0,
    "raw": {
-    "acwrPercent": 73,
-    "acwrStatus": "HIGH",
-    "acwrStatusFeedback": "FEEDBACK_4",
-    "dailyTrainingLoadAcute": 656,
-    "maxTrainingLoadChronic": 583.5,
-    "minTrainingLoadChronic": 311.20000000000005,
-    "dailyTrainingLoadChronic": 389,
-    "dailyAcuteChronicWorkloadRatio": 1.6
+    "acwrPercent": 61,
+    "acwrStatus": "OPTIMAL",
+    "acwrStatusFeedback": "FEEDBACK_3",
+    "dailyTrainingLoadAcute": 560,
+    "maxTrainingLoadChronic": 570.0,
+    "minTrainingLoadChronic": 304.0,
+    "dailyTrainingLoadChronic": 380,
+    "dailyAcuteChronicWorkloadRatio": 1.4
    }
   },
-  "endurance_score": 6344,
+  "endurance_score": 6336,
   "hill_score": 51,
   "fitness_age": 25.81976177488468,
   "garmin_prs": [
@@ -56,12 +56,6 @@
    }
   ],
   "intensity_weeks": [
-   {
-    "week": "2026-10-26",
-    "moderate": 318,
-    "vigorous": 180,
-    "goal": 150
-   },
    {
     "week": "2026-11-02",
     "moderate": 15,
@@ -109,29 +103,35 @@
     "moderate": 3,
     "vigorous": 232,
     "goal": 150
+   },
+   {
+    "week": "2026-12-28",
+    "moderate": 0,
+    "vigorous": 0,
+    "goal": 150
    }
   ]
  },
  "training_load": {
   "source": "garmin",
-  "acute": 656,
-  "chronic": 389,
-  "acwr": 1.6,
-  "band": "high",
+  "acute": 560,
+  "chronic": 380,
+  "acwr": 1.4,
+  "band": "optimal",
   "note": "Garmin pasma: <0.8 nizke, 0.8-1.4 optimalne, 1.5-1.9 vysoke, 2.0+ velmi vysoke. source=garmin -> Garmin Load Ratio, source=odhad -> vlastny vypocet."
  },
  "readiness_note": "readiness = ranna hodnota po prebudeni, readiness_now = posledna hodnota dna",
  "week_now": {
-  "km": 38.8,
-  "pace": "5:49",
-  "hr": 151,
-  "n": 3
+  "km": 31.7,
+  "pace": "5:39",
+  "hr": 158,
+  "n": 2
  },
  "week_prev": {
-  "km": 15.1,
-  "pace": "5:38",
-  "hr": 159,
-  "n": 1
+  "km": 22.2,
+  "pace": "5:56",
+  "hr": 148,
+  "n": 2
  },
  "personal_records": [
   {
@@ -2457,16 +2457,21 @@
    "hill_score": 51,
    "fitness_age": 25.81976177488468,
    "load_ratio": 1.6
+  },
+  {
+   "date": "2026-12-28",
+   "vo2max": null,
+   "half_s": 6218,
+   "time5k_s": 1272,
+   "time10k_s": 2720,
+   "endurance_score": 6336,
+   "hill_score": 51,
+   "fitness_age": 25.81976177488468,
+   "load_ratio": 1.4
   }
  ],
  "gear": [],
  "intensity_minutes_weekly": [
-  {
-   "week": "2026-10-26",
-   "moderate": 318,
-   "vigorous": 180,
-   "goal": 150
-  },
   {
    "week": "2026-11-02",
    "moderate": 15,
@@ -2513,6 +2518,12 @@
    "week": "2026-12-21",
    "moderate": 3,
    "vigorous": 232,
+   "goal": 150
+  },
+  {
+   "week": "2026-12-28",
+   "moderate": 0,
+   "vigorous": 0,
    "goal": 150
   }
  ],
@@ -2738,9 +2749,9 @@
   },
   "month_label": "2026-12",
   "year_label": "2026",
-  "day_of_month": 27,
+  "day_of_month": 28,
   "days_in_month": 31,
-  "day_of_year": 361,
+  "day_of_year": 362,
   "days_in_year": 365
  },
  "activities": [
@@ -9092,8 +9103,28 @@
    "readiness_now": 1,
    "readiness_src": "morning",
    "rhr": 53.0,
-   "steps": 217,
-   "stress_avg": 27
+   "steps": 783,
+   "stress_avg": 31
+  },
+  {
+   "date": "2026-12-28",
+   "sleep_s": 25320,
+   "sleep_score": 84,
+   "deep_s": 5880,
+   "light_s": 16320,
+   "rem_s": 3120,
+   "awake_s": 1740,
+   "hrv_last_night": 71,
+   "hrv_status": "BALANCED",
+   "bb_max": 82,
+   "bb_min": 22,
+   "readiness": 20,
+   "readiness_level": "POOR",
+   "readiness_now": 25,
+   "readiness_src": "morning",
+   "rhr": 50.0,
+   "steps": 1550,
+   "stress_avg": 23
   }
  ]
 }
