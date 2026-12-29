@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T12:55",
+ "generated_at": "2026-12-29T22:45",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-29T12:55",
+  "synced_at": "2026-12-29T22:45",
   "race_predictions": {
    "time5k_s": 1272,
    "time10k_s": 2721,
@@ -34,7 +34,7 @@
   },
   "endurance_score": 6330,
   "hill_score": 51,
-  "fitness_age": 25.81976177488468,
+  "fitness_age": 26.053082137508863,
   "garmin_prs": [
    {
     "key": "5k",
@@ -2477,7 +2477,7 @@
    "time10k_s": 2721,
    "endurance_score": 6330,
    "hill_score": 51,
-   "fitness_age": 25.81976177488468,
+   "fitness_age": 26.053082137508863,
    "load_ratio": 1.2
   }
  ],
@@ -9154,8 +9154,8 @@
    "readiness_now": 53,
    "readiness_src": "morning",
    "rhr": 45.0,
-   "steps": 2706,
-   "stress_avg": 17
+   "steps": 5549,
+   "stress_avg": 18
   }
  ]
 }
