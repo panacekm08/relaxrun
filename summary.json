@@ -1,39 +1,20 @@
 {
- "generated_at": "2026-12-28T13:33",
+ "generated_at": "2026-12-29T01:10",
  "goal": {
   "race": "half_marathon",
   "target": "1:45:00",
   "target_s": 6300
  },
  "meta": {
-  "synced_at": "2026-12-28T13:33",
+  "synced_at": "2026-12-29T01:10",
   "race_predictions": {
    "time5k_s": 1272,
    "time10k_s": 2720,
    "half_s": 6218,
    "marathon_s": 13919
   },
-  "training_status": "UNPRODUCTIVE_4",
-  "garmin_load": {
-   "ratio": 1.4,
-   "acute": 560,
-   "chronic": 380,
-   "status": "OPTIMAL",
-   "chronic_min": 304.0,
-   "chronic_max": 570.0,
-   "raw": {
-    "acwrPercent": 61,
-    "acwrStatus": "OPTIMAL",
-    "acwrStatusFeedback": "FEEDBACK_3",
-    "dailyTrainingLoadAcute": 560,
-    "maxTrainingLoadChronic": 570.0,
-    "minTrainingLoadChronic": 304.0,
-    "dailyTrainingLoadChronic": 380,
-    "dailyAcuteChronicWorkloadRatio": 1.4
-   }
-  },
-  "endurance_score": 6336,
-  "hill_score": 51,
+  "endurance_score": null,
+  "hill_score": null,
   "fitness_age": 25.81976177488468,
   "garmin_prs": [
    {
@@ -113,10 +94,10 @@
   ]
  },
  "training_load": {
-  "source": "garmin",
-  "acute": 560,
-  "chronic": 380,
-  "acwr": 1.4,
+  "source": "odhad",
+  "acute": 279,
+  "chronic": 213,
+  "acwr": 1.31,
   "band": "optimal",
   "note": "Garmin pasma: <0.8 nizke, 0.8-1.4 optimalne, 1.5-1.9 vysoke, 2.0+ velmi vysoke. source=garmin -> Garmin Load Ratio, source=odhad -> vlastny vypocet."
  },
@@ -2468,6 +2449,17 @@
    "hill_score": 51,
    "fitness_age": 25.81976177488468,
    "load_ratio": 1.4
+  },
+  {
+   "date": "2026-12-29",
+   "vo2max": null,
+   "half_s": 6218,
+   "time5k_s": 1272,
+   "time10k_s": 2720,
+   "endurance_score": null,
+   "hill_score": null,
+   "fitness_age": 25.81976177488468,
+   "load_ratio": null
   }
  ],
  "gear": [],
@@ -2749,9 +2741,9 @@
   },
   "month_label": "2026-12",
   "year_label": "2026",
-  "day_of_month": 28,
+  "day_of_month": 29,
   "days_in_month": 31,
-  "day_of_year": 362,
+  "day_of_year": 363,
   "days_in_year": 365
  },
  "activities": [
@@ -9123,8 +9115,23 @@
    "readiness_now": 25,
    "readiness_src": "morning",
    "rhr": 50.0,
-   "steps": 1550,
-   "stress_avg": 23
+   "steps": 7325,
+   "stress_avg": 33
+  },
+  {
+   "date": "2026-12-29",
+   "sleep_s": null,
+   "sleep_score": null,
+   "deep_s": null,
+   "light_s": null,
+   "rem_s": null,
+   "awake_s": null,
+   "hrv_last_night": null,
+   "hrv_status": null,
+   "readiness": null,
+   "readiness_now": null,
+   "readiness_level": null,
+   "readiness_src": "none"
   }
  ]
 }
